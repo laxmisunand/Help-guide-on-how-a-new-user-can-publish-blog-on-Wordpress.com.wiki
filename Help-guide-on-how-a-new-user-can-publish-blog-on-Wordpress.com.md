@@ -6,6 +6,24 @@
 1. How to add content, like posts and pages, to your site
 1. How to use the Block editor
 1. How to use the Customizer to make site-wide changes, like adding a menu and setting the home page  
+|Table Of Contents|
+---|
+ | Getting Started
+  (a)Follow the steps to create an account and verify your email id 
+  (b)create a free blog domain name 
+ 
+  (c)Pick the free plan for bloggers 
+
+The Basics 
+
+Add Content 
+   (a)AddYour Home Page 
+Customization
+  (a)Set a Home Page and Posts Page 
+  (b)Add a Menu -Decide the Top Navigation Menu
+  (c)Add Footer Menu 
+  (d)Change Theme  
+  (e)Widgets | 
 #### The Basics 
 
 There are two parts to every WordPress.com site: 
@@ -14,15 +32,7 @@ There are two parts to every WordPress.com site:
 ---|---
 |The content on your site is made up of pages, posts, and media. You can add or edit pages and posts by going to My Sites → Posts/Pages. You will make changes using the Block editor|Site-wide changes, such as editing menus, adjusting colors, adding widgets, and more, are done from the Customizer. You can get to the Customizer by going to My Site(s) → Appearance → Customize|
 
-|Table Of Contents|
----|
- |Getting Started
-  (a)Follow the steps to create an account and verify your email id 
-  (b)Decide a Name 
-  (c)Select the free plan
-  (d)Plan Your Home Page 
-  (e)Decide the Top Navigation Menu 
-  (f)Decide the Footer Menu Step| 
+
 
  
 #### Getting Started
@@ -40,7 +50,9 @@ There are two parts to every WordPress.com site:
       b) Create your account with email id   
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png) 
 
+(2) Decide a Name 
 
+(3) Select the Free Plan
 
        
         
