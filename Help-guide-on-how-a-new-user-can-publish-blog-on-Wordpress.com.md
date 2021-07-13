@@ -29,7 +29,8 @@
 
 
       b) Create your account with email id <insert second screenshot)  
-https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png) 
+
 
 
        
