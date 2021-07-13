@@ -17,7 +17,7 @@
   (d)Plan Your Home Page 
   (e)Decide the Top Navigation Menu 
   (f)Decide the Footer Menu Step| 
-#### 2.The Basics 
+#### 1.The Basics 
 
 There are two parts to every WordPress.com site: 
 
@@ -27,17 +27,17 @@ Customization – Site-wide changes, such as editing menus, adjusting colors, ad
  
 #### 2.Getting Started
 
- (a)Follow the steps to create an account and verify your email id 
+ (1)Follow the steps to create an account and verify your email id 
 
-    * Sign Up with Wordpress.com 
+    (a)Sign Up with Wordpress.com 
 
-      a) URL: www.wordpress.com <insert first screenshot>  
+      URL: www.wordpress.com   
 
 
 ![Pic1](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic1.png) 
 
 
-      b) Create your account with email id <insert second screenshot)  
+      b) Create your account with email id   
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png) 
 
 
