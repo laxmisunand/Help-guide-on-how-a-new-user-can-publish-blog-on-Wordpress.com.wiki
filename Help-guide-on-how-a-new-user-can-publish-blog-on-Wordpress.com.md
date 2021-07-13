@@ -22,12 +22,15 @@
 
  1. Sign Up with Wordpress.com 
 
-      a) URL: www.wordpress.com <insert first screenshot> 
+      a) URL: www.wordpress.com <insert first screenshot>  
+
 
 ![Pic1](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic1.png) 
 
 
-      b) Create your account with email id <insert second screenshot)
+      b) Create your account with email id <insert second screenshot)  
+https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png
+
 
        
         
