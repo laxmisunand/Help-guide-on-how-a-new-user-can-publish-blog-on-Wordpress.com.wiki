@@ -109,4 +109,6 @@ Widgets are tools or content that you can add, arrange, and remove from the spec
     Drag and drop menu items to order them. 
 
     Save the menu. 
-### To add a new blog, click on post on the left menu and click on “add new post”
+### To add a new blog, click on post on the left menu and click on “add new post” 
+You need to click on "Publish" when you create pages and posts to make it visible to the public. 
+Finally you need to launch your site. 
