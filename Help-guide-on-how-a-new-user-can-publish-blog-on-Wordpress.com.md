@@ -79,7 +79,12 @@ Once you click on the page you need, it will open another window where you can a
 To make these changes on the pages you created, you need to open the customizer. TO do so - go to My Site(s) → Appearance → Customize. 
 
 
-![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic9.png) 
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic9.png)  
+Add a Menu
+
+To add pages created to your menu, go to Menus → Primary → Add Items. You’ll now see a list of published pages! Click on the pages you want to add to the menu.  
+
+
 Set a Home Page and Posts Page
 
 The first thing to do is set a homepage. To do this, select Homepage Settings, choose a static page. 
