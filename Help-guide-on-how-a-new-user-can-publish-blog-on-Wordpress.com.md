@@ -18,9 +18,9 @@ Add Content
    (A)Set a Home Page and Posts Page 
 Customization 
   (A)Add a Menu -Decide the Top Navigation Menu
-  (B)Add Footer Menu 
-  (C)Change Theme  
-  (D)Widgets|
+  (B)Create Post
+  (C)Widgets-Add Footer Menu & Social Menu
+  (D)Launch site|
 #### The Basics 
 
 There are two parts to every WordPress.com site: 
@@ -111,4 +111,7 @@ Widgets are tools or content that you can add, arrange, and remove from the spec
     Save the menu. 
 ### To add a new blog, click on post on the left menu and click on “add new post” 
 You need to click on "Publish" when you create pages and posts to make it visible to the public. 
-Finally you need to launch your site. 
+Finally, you need to launch your site. 
+To Launch Site , Go to - MyHome - on the right rise, select Launch your site-you need to give a name to your site-select the free version and submit.  
+
+## Happy Blogging!!!
