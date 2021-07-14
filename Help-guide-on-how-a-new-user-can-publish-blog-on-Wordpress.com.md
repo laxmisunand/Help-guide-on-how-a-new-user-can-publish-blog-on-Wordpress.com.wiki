@@ -26,7 +26,7 @@ Wordpress is a powerful blogging tool with a wide range of features. WordPress i
 
  #### Follow the steps to create an account and verify your email id 
 
-    #### Sign Up with Wordpress.com 
+      Sign Up with Wordpress.com 
 
       URL: www.wordpress.com   
 
@@ -34,7 +34,7 @@ Wordpress is a powerful blogging tool with a wide range of features. WordPress i
 ![Pic1](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic1.png) 
 
 
-      ##### Create your account with email id   
+       Create your account with email id   
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png) 
 
  ##### create a free blog domain name  
