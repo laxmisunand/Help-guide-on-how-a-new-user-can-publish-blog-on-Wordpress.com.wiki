@@ -111,7 +111,9 @@ Widgets are tools or content that you can add, arrange, and remove from the spec
     Save the menu. 
 ### To add a new blog, click on post on the left menu and click on “add new post” 
 You need to click on "Publish" when you create pages and posts to make it visible to the public. 
-Finally, you need to launch your site. 
+Finally, you need to launch your site.  
+
+### Launch Site :  
 To Launch Site , Go to - MyHome - on the right rise, select Launch your site-you need to give a name to your site-select the free version and submit.  
 
 ## Happy Blogging!!!
