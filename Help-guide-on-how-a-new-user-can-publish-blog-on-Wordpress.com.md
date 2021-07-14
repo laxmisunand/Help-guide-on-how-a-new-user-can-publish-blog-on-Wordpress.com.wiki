@@ -95,12 +95,11 @@ The first thing to do is set a homepage. To do this, select Homepage Settings, c
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic10.png) 
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic11.png)  
 Click on Save Changes 
-
-###widgets
+### widgets
 
 Widgets are tools or content that you can add, arrange, and remove from the specific areas of your site (typically your sidebar and footer.) You can add widgets by going to My Site(s) → Appearance → Customize → Widgets. From there, you can see a list of available widget areas on your site that you can use. Widget areas are theme-dependent. 
 
-###Create the Footer Menu and Social Links Menu .
+### Create the Footer Menu and Social Links Menu. 
 
     Go to Appearance -> Menus and click the + to create a new Footer menu(Social Links Menu). 
 
@@ -110,4 +109,4 @@ Widgets are tools or content that you can add, arrange, and remove from the spec
     Drag and drop menu items to order them. 
 
     Save the menu. 
-###To add a new blog, click on post on the left menu and click on “add new post”
+### To add a new blog, click on post on the left menu and click on “add new post”
