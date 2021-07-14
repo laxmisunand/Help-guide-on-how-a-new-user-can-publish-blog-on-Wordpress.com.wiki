@@ -84,7 +84,8 @@ Add a Menu
 
 To add pages created to your menu, go to Menus → Primary → Add Items. You’ll now see a list of published pages! Click on the pages you want to add to the menu.  
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Menu1.png) 
-![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/menu2.png)
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/menu2.png) 
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/menu3.png)
 
 Set a Home Page and Posts Page
 
