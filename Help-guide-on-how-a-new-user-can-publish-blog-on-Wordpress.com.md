@@ -48,7 +48,8 @@ There are two parts to every WordPress.com site:
       b) Create your account with email id   
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic2.png) 
 
- (B)create a free blog domain name 
+ (B)create a free blog domain name  
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic3.png)
 
  (C)Pick the free plan for bloggers        
         
