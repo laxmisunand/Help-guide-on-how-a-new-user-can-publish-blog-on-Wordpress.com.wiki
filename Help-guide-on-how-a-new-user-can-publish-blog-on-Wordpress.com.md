@@ -83,4 +83,8 @@ To make these changes on the pages you created, you need to open the customizer.
 Set a Home Page and Posts Page
 
 The first thing to do is set a homepage. To do this, select Homepage Settings, choose a static page. 
-![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic10.png)
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic10.png) 
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic11.png)  
+Click on Save Changes 
+
+
