@@ -67,5 +67,5 @@ To add pages
 go to My Site(s) → Pages, then click Add New Page. 
 
 
-
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic6.png)
 
