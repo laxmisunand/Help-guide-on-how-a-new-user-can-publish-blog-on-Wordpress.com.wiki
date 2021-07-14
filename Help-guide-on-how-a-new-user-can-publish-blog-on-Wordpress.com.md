@@ -64,8 +64,10 @@ A page is best used for content that isn’t going to change very often. Pages w
 Posts, or blog posts, are more like news articles. Examples of posts include updates about your industry, a personal journal, movie reviews, and other similar specific pieces of writing. 
 
 To add pages 
-go to My Site(s) → Pages, then click Add New Page. 
+-go to My Site(s) → Pages, then click Add New Page. 
 
 
-![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic6.png)
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic6.png)  
+You can select the pages you need from the list 
+
 
