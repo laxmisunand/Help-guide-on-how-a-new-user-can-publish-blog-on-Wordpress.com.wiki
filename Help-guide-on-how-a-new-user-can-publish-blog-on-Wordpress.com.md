@@ -1,4 +1,4 @@
-**Wordpress ** is a powerful blogging tool with a wide range of features. WordPress is the simplest, most popular way to create your own website or blog. 
+Wordpress is a powerful blogging tool with a wide range of features. WordPress is the simplest, most popular way to create your own website or blog. 
 > “The basic WordPress software is simple and predictable so you can easily get started. It also offers powerful features for growth and success.” - WordPress.com
 
 ## You can use this guide to learn:
@@ -7,32 +7,21 @@
 1. How to use the Block editor
 1. How to use the Customizer to make site-wide changes, like adding a menu and setting the home page  
  
-|Table Of Contents|
----|
- |Getting Started
-  (A)Follow the steps to create an account and verify your email id 
-  (B)create a free blog domain name 
-  (C)Pick the free plan for bloggers 
-The Basics 
-Add Content 
-   (A)Set a Home Page and Posts Page 
-Customization 
-  (A)Add a Menu -Decide the Top Navigation Menu
-  (B)Create Post
-  (C)Widgets-Add Footer Menu & Social Menu
-  (D)Launch site|
-#### The Basics 
+## Table of Contents
+* [Getting Started](###Getting-Started)
+   * [Follow the steps to create an account and verify your email id](####Follow-the-steps-to-create-an-account-and-verify-your-email-id)
+   * [create a free blog domain name](####create-a-free-blog-domain-name)
+   * [Pick the free plan for bloggers](####Pick-the-free-plan-for-bloggers)
+* [The Basics](###The-Basics)
+   * [Add Content](####Add-Content)
+      * [Set a Home Page and Posts Page](####Set-a-Home-Page-and-Posts-Page) 
+* [Customization](###Customization)
+   * [Add a Menu -Decide the Top Navigation Menu](####Add-a-Menu-Decide-the-Top-Navigation-Menu)
+   * [Create Post](####Create-Post)
+   * [Widgets-Add Footer Menu & Social Menu](####Widgets-Add-Footer-Menu-&-Social-Menu)
+   * [Launch site](####Launch-site)  
 
-There are two parts to every WordPress.com site: 
-
-|Content|Customization|
----|---
-|The content on your site is made up of pages, posts, and media. You can add or edit pages and posts by going to My Sites → Posts/Pages. You will make changes using the Block editor|Site-wide changes, such as editing menus, adjusting colors, adding widgets, and more, are done from the Customizer. You can get to the Customizer by going to My Site(s) → Appearance → Customize|
-
-
-
- 
-#### Getting Started
+### Getting Started
 
  (A)Follow the steps to create an account and verify your email id 
 
@@ -55,7 +44,14 @@ There are two parts to every WordPress.com site:
         
             
 ### The Basics 
- Add Content 
+
+There are two parts to every WordPress.com site: 
+
+|Content|Customization|
+---|---
+|The content on your site is made up of pages, posts, and media. You can add or edit pages and posts by going to My Sites → Posts/Pages. You will make changes using the Block editor|Site-wide changes, such as editing menus, adjusting colors, adding widgets, and more, are done from the Customizer. You can get to the Customizer by going to My Site(s) → Appearance → Customize|
+ 
+#### Add Content 
 -To add content, go to My Site(s) → Pages and My Site(s) → Posts. This is where you’ll add the main content of your site.
 
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic5.png)  
@@ -75,7 +71,7 @@ You can select the pages you need from the list
 Once you click on the page you need, it will open another window where you can add title, content etc.  
 
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic8.png) 
-### Customization  
+#### Customization  
 To make these changes on the pages you created, you need to open the customizer. TO do so - go to My Site(s) → Appearance → Customize. 
 
 
