@@ -51,7 +51,8 @@ There are two parts to every WordPress.com site:
  (B)create a free blog domain name  
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic3.png)
 
- (C)Pick the free plan for bloggers        
+ (C)Pick the free plan for bloggers  
+![pic4](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic4.png)       
         
             
 
