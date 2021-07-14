@@ -74,4 +74,9 @@ You can select the pages you need from the list
 ![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic7.png) 
 Once you click on the page you need, it will open another window where you can add title, content etc.  
 
-![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic8.png)
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic8.png) 
+### Customization  
+To make these changes on the pages you created, you need to open the customizer. TO do so - go to My Site(s) → Appearance → Customize. 
+
+
+
