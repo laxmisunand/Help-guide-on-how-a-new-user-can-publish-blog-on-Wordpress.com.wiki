@@ -15,13 +15,12 @@
   (C)Pick the free plan for bloggers 
 The Basics 
 Add Content 
-   (A)AddYour Home Page 
+   (A)Set a Home Page and Posts Page 
 Customization 
-  (A)Set a Home Page and Posts Page 
-  (B)Add a Menu -Decide the Top Navigation Menu
-  (C)Add Footer Menu 
-  (D)Change Theme  
-  (E)Widgets|
+  (A)Add a Menu -Decide the Top Navigation Menu
+  (B)Add Footer Menu 
+  (C)Change Theme  
+  (D)Widgets|
 #### The Basics 
 
 There are two parts to every WordPress.com site: 
@@ -57,8 +56,15 @@ There are two parts to every WordPress.com site:
             
 ### The Basics 
  Add Content 
-To add content, go to My Site(s) → Pages and My Site(s) → Posts. This is where you’ll add the main content of your site.
+-To add content, go to My Site(s) → Pages and My Site(s) → Posts. This is where you’ll add the main content of your site.
 
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/Pic5.png)  
+A page is best used for content that isn’t going to change very often. Pages would be a home page, an about page, a contact page, or even a page that lists your products or services.
+
+Posts, or blog posts, are more like news articles. Examples of posts include updates about your industry, a personal journal, movie reviews, and other similar specific pieces of writing. 
+
+To add pages 
+go to My Site(s) → Pages, then click Add New Page. 
 
 
 
