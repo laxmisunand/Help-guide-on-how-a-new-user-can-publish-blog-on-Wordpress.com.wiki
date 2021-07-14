@@ -55,6 +55,9 @@ There are two parts to every WordPress.com site:
 ![pic4](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic4.png)       
         
             
+### The Basics 
+ Add Content 
+To add content, go to My Site(s) → Pages and My Site(s) → Posts. This is where you’ll add the main content of your site.
 
 
 
