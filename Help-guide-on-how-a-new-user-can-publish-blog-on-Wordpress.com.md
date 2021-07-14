@@ -71,3 +71,4 @@ To add pages
 You can select the pages you need from the list 
 
 
+![](https://github.com/laxmisunand/Help-guide-on-how-a-new-user-can-publish-blog-on-Wordpress.com/blob/main/pic7.png)
